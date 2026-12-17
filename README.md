@@ -25,6 +25,10 @@
 composer require lptracker/php-sdk
 ```
 
+## Авторизация
+
+Для работы нужен токен API. Создайте его в личном кабинете LPTracker в разделе [«Токены API»](https://my.lptracker.ru/land/lk/staff/api_tokens/) и передайте в параметре `token` или в переменной окружения `LPTRACKER_TOKEN`. Подробнее — в [документации](http://docs.direct.lptracker.ru/basic/auth/).
+
 ## Простой пример
 
 ```php
@@ -35,8 +39,7 @@ require_once 'vendor/autoload.php';
 use LPTracker\LPTracker;
 
 $api = new LPTracker([
-    'login' => 'user@example.com',
-    'password' => 'yourPassword',
+    'token' => 'lpt_yourToken',
     'service' => 'testService',
 ]);
 $projects = $api->getProjectList();

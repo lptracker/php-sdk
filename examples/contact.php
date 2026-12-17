@@ -5,9 +5,8 @@ require_once '..\vendor\autoload.php';
 use LPTracker\LPTracker;
 
 $api = new LPTracker([
-    'login'    => 'login@example.com',
-    'password' => 'password',
-    'service'  => 'SDK (example)'
+    'token'   => 'lpt_yourToken',
+    'service' => 'SDK (example)'
 ]);
 
 //Получение списка проектов
